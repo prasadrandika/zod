@@ -45,6 +45,7 @@ export { default as pt } from "./pt.js";
 export { default as ptBR } from "./pt-BR.js";
 export { default as ro } from "./ro.js";
 export { default as ru } from "./ru.js";
+export { default as si } from "./si.js";
 export { default as sk } from "./sk.js";
 export { default as sl } from "./sl.js";
 export { default as sv } from "./sv.js";
